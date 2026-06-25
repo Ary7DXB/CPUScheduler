@@ -1,4 +1,4 @@
-# ThreadScheduler
+# CPUScheduler
 
 A concurrent CPU scheduler built in Java that coordinates heterogeneous compute resources under contention. The scheduler uses a custom monitor with `ReentrantLock` and `Condition` variables to safely assign CPU and IO cores to multi-burst processes, supporting both **FCFS** and **SJF** scheduling policies.
 
